@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Literature L3/S1 – Revision</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#1d2330;--mut:#5b6475;--card:#fff;--line:#e3e0d8;--ac:#1f5fbf;--arbg:#eef6ee;--arln:#2e8b57;--exbg:#fff6e0;--exln:#d99a00;--fcbg:#eaf1fc;--fcln:#1f5fbf;--hot:#c0392b;--nope:#7a7f8c}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#14171d;--fg:#e8eaf0;--mut:#a3abbb;--card:#1c212b;--line:#2d3442;--ac:#7fb0ff;--arbg:#17261d;--arln:#4cc487;--exbg:#2a2412;--exln:#e0b13a;--fcbg:#162235;--fcln:#7fb0ff;--hot:#ff8a7a;--nope:#98a0b0}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#14171d;--fg:#e8eaf0;--mut:#a3abbb;--card:#1c212b;--line:#2d3442;--ac:#7fb0ff;--arbg:#17261d;--arln:#4cc487;--exbg:#2a2412;--exln:#e0b13a;--fcbg:#162235;--fcln:#7fb0ff;--hot:#ff8a7a;--nope:#98a0b0}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.65 Georgia,"Times New Roman",serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--card);border-bottom:1px solid var(--line);padding:8px 16px;font:600 15px system-ui,sans-serif;display:flex;justify-content:space-between;gap:8px}
+#bar{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:var(--ac)}
+main{max-width:760px;margin:0 auto;padding:20px 16px 80px}
+h1{font-size:1.9em;line-height:1.2;margin:.4em 0 .2em}
+h2{font-size:1.45em;margin:2.2em 0 .4em;padding-top:.6em;border-top:2px solid var(--line);color:var(--ac)}
+h3{font-size:1.1em;margin:1.4em 0 .3em}
+p,li{margin:.5em 0}
+.sub{color:var(--mut);font-family:system-ui,sans-serif;font-size:.9em}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0;font:14px system-ui,sans-serif}
+nav a{padding:5px 10px;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--ac);text-decoration:none;text-align:center;line-height:1.35}
+.na{font:13px "Segoe UI",Tahoma,Arial,sans-serif;color:var(--arln)}
+#up{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ac);font-size:20px;cursor:pointer;z-index:12;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.aq{display:block;direction:rtl;text-align:right;font:15px/1.6 "Segoe UI",Tahoma,Arial,sans-serif;color:var(--arln);margin-top:3px}
+.tag{display:inline-block;font:700 12px system-ui,sans-serif;padding:2px 8px;border-radius:99px;vertical-align:middle;margin-left:6px;color:#fff;background:var(--hot)}
+.tag.no{background:var(--nope)}
+.ar{direction:rtl;text-align:right;background:var(--arbg);border-right:5px solid var(--arln);padding:10px 14px;border-radius:8px;margin:12px 0;font:17px/1.9 "Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif}
+.ar>b:first-child{display:block;color:var(--arln);margin-bottom:4px}
+.ar .it{padding:5px 0;border-bottom:1px dashed var(--line)}.ar .it:last-child{border-bottom:0}
+.ar .it b{color:var(--fg)}
+.fc{background:var(--fcbg);border-right-color:var(--fcln)}.fc>b:first-child{color:var(--fcln)}.fc li{margin:3px 0}
+.ar ul{padding-right:20px;padding-left:0;margin:4px 0}
+.ex{background:var(--exbg);border-left:5px solid var(--exln);padding:8px 14px;border-radius:8px;margin:10px 0}
+.def{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--ac);padding:8px 14px;border-radius:8px;margin:10px 0}
+.tw{overflow-x:auto;margin:10px 0}
+table{border-collapse:collapse;width:100%;min-width:480px;font:15px/1.45 system-ui,sans-serif;background:var(--card)}
+th,td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:var(--bg)}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 14px;margin:10px 0}
+summary{cursor:pointer;font-weight:700;font-family:system-ui,sans-serif}
+@media print{header,#up{display:none}}
+
+.sec{border:0!important;background:none!important;padding:0!important;margin:0!important}
+.sec>summary{list-style:none;display:block;font-weight:400!important;cursor:pointer}
+.sec>summary::-webkit-details-marker{display:none}
+.sec>summary h2{margin:14px 0 0;padding:10px 0 8px}
+.sec>summary h2::after{content:" ▸";font-size:.7em;color:var(--mut)}
+.sec[open]>summary h2::after{content:" ▾"}
+.ctl{display:flex;gap:8px;margin:6px 0 14px;font:14px system-ui,sans-serif}
+.ctl button{padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ac);cursor:pointer}
+.leg{font:14px/1.7 system-ui,sans-serif}
+</style>
+</head>
+<body>
+<header><span>📖 Literature L3/S1 – Revision</span><span id="pct">0%</span><i id="bar"></i></header>
+<main>
+<h1>Literature · L3 · Semester 5</h1>
+<p class="sub">Dr. Boussebha · Naama University · English first, Arabic notes in the green boxes · 🎯 blue boxes = focus · <span class="tag">⭐ already asked</span> = came in the test.</p>
+
+<div class="ar fc"><b>👋 كيف أستعمل الصفحة؟</b>
+<div class="it"><b>1.</b> ابدأ بقسم <b>"الاختبار السابق"</b>: سُئلتم عن <b>النظريات والحركات الأدبية</b>.</div>
+<div class="it"><b>2.</b> اضغط على الأزرار للانتقال. المحاضرات بالترتيب: الحركات ← النظريات ← الحداثة ← جويس ← كونراد ← دوغلاس.</div>
+<div class="it"><b>3.</b> اضغط على الأسئلة (▶) لتظهر الأجوبة. زر <b>⬆</b> للرجوع إلى الأعلى.</div></div>
+
+<nav>
+<a href="#focus">🧭 Start here<br><span class="na">ابدأ من هنا</span></a><a href="#t">🔴 ⭐ Last test<br><span class="na">الاختبار السابق</span></a><a href="#a">🟢 1 Literature matters<br><span class="na">أهمية الأدب</span></a><a href="#b">🔴 2 Movements<br><span class="na">الحركات الأدبية</span></a><a href="#c">🔴 3 Theories<br><span class="na">النظريات</span></a><a href="#d">🔴 4 Modernism<br><span class="na">الحداثة</span></a><a href="#e">🔴 5 Techniques<br><span class="na">التقنيات</span></a><a href="#f">🟠 6 Joyce: The Dead<br><span class="na">الموتى</span></a><a href="#g">🟠 7 Conrad: Heart of Darkness<br><span class="na">قلب الظلام</span></a><a href="#h">🟠 8 Douglass<br><span class="na">دوغلاس</span></a><a href="#i">🔴 9 Self-test<br><span class="na">اختبر نفسك</span></a>
+</nav>
+<div class="ctl"><button id="oa">Open all · فتح الكل</button><button id="ca">Close all · طي الكل</button></div>
+
+<h2 id="focus">🧭 Start here: what to focus on</h2>
+<div class="ar fc"><b>🎯 من أين أبدأ؟</b><ul><li><b>🔴 أساسي:</b> الحركات والنظريات (سُئلتم عنها)، ثم الحداثة وتقنياتها، لأنها الأساس لكل النصوص.</li><li><b>🟠 مهم:</b> النصوص الثلاثة: جويس، كونراد، دوغلاس (الملخص، الشخصيات، المواضيع، التقنيات).</li><li><b>🟢 للتعمق:</b> قسم "أهمية الأدب" والأسئلة التطبيقية.</li></ul></div>
+<p class="leg"><b>🔴 Must know</b>: it was in the test, or everything else depends on it.<br><b>🟠 Should know</b>: very likely in the exam.<br><b>🟢 Nice to know</b>: background, for longer answers.<br>Nothing was removed. The colours only tell you the order to study in. Tap a section title to open or close it.</p>
+<h3>Study order</h3>
+<div class="tw"><table><tr><th>Step</th><th>What to do</th><th>Priority</th></tr>
+<tr><td>1</td><td>Movements and theories: learn each in 2 sentences + 1 example, and practise the model answer</td><td>🔴</td></tr>
+<tr><td>2</td><td>Modernism: 7 causes, characteristics, the 15 techniques and the "don't confuse" pairs</td><td>🔴</td></tr>
+<tr><td>3</td><td>The three texts: summary, characters, themes, techniques (use the table below)</td><td>🟠</td></tr>
+<tr><td>4</td><td>Self-test at the end, answer aloud</td><td>🔴</td></tr>
+<tr><td>5</td><td>"Why literature matters" and the practice questions</td><td>🟢</td></tr></table></div>
+<h3>One table for all three texts</h3>
+<div class="tw"><table><tr><th>Text</th><th>Movement / tradition</th><th>Key techniques</th><th>Theory lens</th></tr>
+<tr><td><b>Joyce, "The Dead"</b> (1914)</td><td>Modernism</td><td>Epiphany, symbolism (snow), free indirect discourse, interior reflection, irony</td><td>Psychoanalytic, Feminist, Marxist, Reader-response, Deconstruction (all in the lesson)</td></tr>
+<tr><td><b>Conrad, <i>Heart of Darkness</i></b> (1899)</td><td>Modernism, with a postcolonial critique</td><td>Framed narrative, symbolism (river, "the horror"), ambiguity</td><td>Postcolonial (Achebe), Reader-response</td></tr>
+<tr><td><b>Douglass, <i>Narrative</i></b> (1845)</td><td>Slave narrative; autobiographical, protest and testimonial tradition</td><td>First-person narration, imagery, irony, contrast, pathos, rhetoric</td><td>Not listed in the lesson. My suggestion: Marxist, postcolonial or historical readings are possible, but check with your teacher.</td></tr></table></div>
+<h3>Answer template for any text question</h3>
+<ol><li><b>Context:</b> author, date, genre, movement.</li><li><b>Summary:</b> 2–3 lines.</li><li><b>Themes:</b> 2–3.</li><li><b>Techniques:</b> with an example from the text.</li><li><b>Theory or movement link.</b></li><li><b>Short conclusion.</b></li></ol>
+<h3>One-line must-knows</h3>
+<ul><li><b>Modernism causes:</b> industrialisation, WWI, Freud/Einstein, decline of religion, mass media, political turmoil, colonial encounters.</li><li><b>Joyce:</b> Gabriel Conroy, Gretta, Michael Furey, Miss Ivors, the snow, epiphany.</li><li><b>Conrad:</b> Marlow, Kurtz, Congo, "The horror! The horror!", the Intended, frame narrative, Achebe's "An Image of Africa".</li><li><b>Douglass:</b> 1845, "Written by Himself", Garrison's preface, Hugh Auld (ch. 6), Covey (ch. 10), literacy paradox, escape in 1838.</li></ul>
+<h2 id="t">🔴 ⭐ The last test: movements and theories</h2>
+<div class="ex"><b>What was asked:</b> name <b>movements</b> and <b>theories</b>. From what you remember, you answered <b>Realism</b> (a movement) and <b>Marxism</b> (a theory). Both are correct and both are in the lesson. If I misunderstood the question, tell me.</div>
+<div class="ar fc"><b>🎯 تذكّر الفرق</b><ul><li><b>الحركة (movement)</b> = أسلوب/اتجاه أدبي في فترة زمنية: مثل Realism, Romanticism, Modernism.</li><li><b>النظرية (theory)</b> = طريقة لتحليل النص: مثل Marxism, Feminism, Formalism.</li></ul></div>
+<h3>Movements: brief explanation</h3>
+<div class="tw"><table><tr><th>Movement</th><th>In one or two sentences</th></tr>
+<tr><td><b>Classicism</b></td><td>Inspired by ancient Greece and Rome. It values order, balance, reason and discipline, and follows established rules (Pope, Dryden).</td></tr>
+<tr><td><b>Romanticism</b></td><td>A reaction against Enlightenment rationalism. It celebrates emotion, imagination, nature and the individual (Wordsworth, Mary Shelley).</td></tr>
+<tr><td><b>Realism</b></td><td>Shows everyday life objectively and in detail, especially the middle and lower classes, and rejects idealism and sentimentality (Flaubert, George Eliot).</td></tr>
+<tr><td><b>Naturalism</b></td><td>A harsher, "scientific" form of realism. People are shaped by heredity, environment and poverty (Zola, Jack London).</td></tr>
+<tr><td><b>Symbolism</b></td><td>Uses symbols, suggestion and mood instead of direct description to express hidden ideas and feelings (Baudelaire, Mallarmé).</td></tr>
+<tr><td><b>Modernism</b></td><td>A break with tradition after industrialisation and World War I. It explores alienation and fragmented consciousness through experimental forms such as stream of consciousness (Joyce, Woolf, Eliot).</td></tr>
+<tr><td><b>Postcolonialism</b></td><td>Deals with the effects of colonisation, cultural identity and resistance, and criticises Eurocentrism (Achebe, Rushdie).</td></tr></table></div>
+<h3>Theories: brief explanation</h3>
+<div class="tw"><table><tr><th>Theory</th><th>In one or two sentences</th></tr>
+<tr><td><b>Formalism / New Criticism</b></td><td>Analyses only the text (structure, imagery, language) through close reading, without the author's life or history.</td></tr>
+<tr><td><b>Historical / Biographical</b></td><td>Explains a text through the author's life and the historical period (Dickens and Victorian poverty).</td></tr>
+<tr><td><b>Structuralism &amp; Semiotics</b></td><td>Looks for underlying structures, signs and binary oppositions that produce meaning (Propp's folktale functions).</td></tr>
+<tr><td><b>Psychoanalytic</b></td><td>Uses Freud and Lacan to find unconscious desires, fears and repression in characters and authors (<i>Hamlet</i>).</td></tr>
+<tr><td><b>Feminist</b></td><td>Examines gender and power, and how literature represents or marginalises women (<i>The Yellow Wallpaper</i>).</td></tr>
+<tr><td><b>Marxist</b></td><td>Reads literature through class struggle, economic power and ideology, asking whose interests the text serves (<i>Animal Farm</i>).</td></tr>
+<tr><td><b>New Historicism / Cultural Materialism</b></td><td>Text and history shape each other; literature is part of the power structures of its time (<i>The Tempest</i> and colonialism).</td></tr>
+<tr><td><b>Reader-Response</b></td><td>The reader creates the meaning, so one text can have many readings (<i>Heart of Darkness</i>).</td></tr>
+<tr><td><b>Postcolonial</b></td><td>Studies race, colonialism, identity and resistance, and challenges Eurocentric narratives (<i>Things Fall Apart</i>).</td></tr></table></div>
+<div class="ex"><b>Model brief answer (2 examples):</b><br><b>Realism</b> is a literary movement of the mid-19th to early 20th century. It portrays everyday life, especially the middle and lower classes, objectively and in detail, and rejects idealism and sentimentality. Examples: Flaubert's <i>Madame Bovary</i> and George Eliot's <i>Middlemarch</i>.<br><b>Marxist theory</b> is a way of analysing literature. It reads a text in the context of class struggle, economic power and ideology, and asks how it supports or challenges capitalism and inequality. Example: Orwell's <i>Animal Farm</i> as an allegory of revolution and the corruption of power.</div>
+<div class="ar fc"><b>🎯 نصيحة للاختبار</b><ul><li>عند الإجابة بإيجاز: اذكر <b>الاسم + الفترة أو التعريف + الفكرة الأساسية + مثال (كاتب أو عمل)</b>. جملتان أو ثلاث تكفي.</li></ul></div>
+<p class="sub">Also in the comparison table: Poststructuralism and Ecocriticism. Other movements are left for next semester: Aestheticism, Expressionism, Surrealism, Existentialism, Absurdism, Magical Realism.</p>
+
+<h2 id="a">🟢 1. Why literature matters</h2>
+<ul><li>Literature is a <b>mirror</b> (human experience) and <b>a window and a bridge</b> (other worlds ↔ our own).</li><li><b>Skills:</b> critical thinking, communication, cultural awareness. <b>Benefits:</b> empathy, vocabulary, imagination, less stress, general knowledge, kindness.</li></ul>
+<div class="tw"><table><tr><th>Book that changed the world</th><th>Effect</th></tr>
+<tr><td><i>Uncle Tom's Cabin</i> (Stowe, 1852)</td><td>Anti-slavery; stirred Northern opinion before the Civil War</td></tr>
+<tr><td><i>The Communist Manifesto</i> (Marx &amp; Engels, 1848)</td><td>Called the proletariat to rise; foundation of socialist revolutions</td></tr>
+<tr><td><i>Silent Spring</i> (Carson, 1962)</td><td>Launched the environmental movement (DDT)</td></tr>
+<tr><td><i>The Feminine Mystique</i> (Friedan, 1963)</td><td>Sparked second-wave feminism</td></tr>
+<tr><td><i>The Diary of a Young Girl</i> (Anne Frank, 1947)</td><td>Humanised the Holocaust</td></tr>
+<tr><td><i>1984</i> (Orwell)</td><td>Propaganda, surveillance; "Big Brother", "doublethink", "thoughtcrime"</td></tr>
+<tr><td><i>To Kill a Mockingbird</i> (Lee)</td><td>Racial prejudice; Atticus Finch; Civil Rights Movement</td></tr></table></div>
+
+<h2 id="b">🔴 2. Literary movements <span class="tag">⭐</span></h2>
+<div class="tw"><table><tr><th>Movement</th><th>Period</th><th>Key ideas</th><th>Writers / works</th></tr>
+<tr><td><b>Classicism</b></td><td>17th–18th c.</td><td>Greek/Roman models; order, balance, reason, discipline, clarity</td><td>Pope, Dryden, Swift, Racine, Molière</td></tr>
+<tr><td><b>Romanticism</b></td><td>late 18th–mid 19th c.</td><td>Reaction to Enlightenment rationalism; emotion, imagination, nature, individualism, the sublime</td><td>Wordsworth (<i>Lyrical Ballads</i>), Coleridge, Mary Shelley (<i>Frankenstein</i>), Poe</td></tr>
+<tr><td><b>Realism</b></td><td>mid 19th–early 20th c.</td><td>Objective, detailed picture of everyday life; middle and lower classes; rejects idealism and sentimentality</td><td>Flaubert (<i>Madame Bovary</i>), George Eliot (<i>Middlemarch</i>), Tolstoy (<i>Anna Karenina</i>)</td></tr>
+<tr><td><b>Naturalism</b></td><td>late 19th c.</td><td>Harsher, "scientific" realism; heredity, environment, determinism; poverty, violence</td><td>Zola, Stephen Crane (<i>Maggie</i>), Jack London</td></tr>
+<tr><td><b>Symbolism</b></td><td>late 19th c. (France, Belgium)</td><td>Suggestion, mood, metaphor and symbols instead of description; mysticism; influenced modernism</td><td>Baudelaire, Mallarmé, Rimbaud</td></tr>
+<tr><td><b>Modernism</b></td><td>early–mid 20th c.</td><td>Alienation, fragmentation, loss of faith in traditional values; experimental forms</td><td>Joyce (<i>Ulysses</i>), Woolf (<i>Mrs Dalloway</i>), T. S. Eliot (<i>The Waste Land</i>), Pound, Faulkner</td></tr>
+<tr><td><b>Postcolonialism</b></td><td>mid 20th c.–present</td><td>Effects of colonisation, cultural identity, resistance; critiques Eurocentrism; hybridity and diaspora</td><td>Achebe (<i>Things Fall Apart</i>), Rushdie (<i>Midnight's Children</i>)</td></tr></table></div>
+<div class="ex"><b>⚠️ Heads-up:</b> in the lesson PDF, the paragraph under "6. Postcolonialism" actually describes <b>postmodernism</b> (single truth questioned, irony, parody, intertextuality). The bullet points (themes and examples) are the postcolonial ones. Use the bullets, and ask Dr. Boussebha if you are unsure.</div>
+<div class="ar fc"><b>🎯 باختصار</b><ul><li>الكلاسيكية: نظام وعقل. الرومانسية: عاطفة وخيال وطبيعة. الواقعية: الحياة اليومية بدقة. الطبيعية: الوراثة والبيئة (زولا).</li><li>الرمزية: إيحاء ورموز. الحداثة: تفكك وتجريب (جويس، وولف، إليوت). ما بعد الاستعمار: الهوية والمقاومة (أتشيبي).</li></ul></div>
+
+<h2 id="c">🔴 3. Literary theories <span class="tag">⭐</span></h2>
+<p class="sub">Theory = tools to interpret a text. Three focal points: <b>Author – Text – Reader</b>.</p>
+<div class="tw"><table><tr><th>Theory</th><th>Focus</th><th>Central question</th><th>Example</th></tr>
+<tr><td><b>Formalism / New Criticism</b></td><td>The text itself: structure, style, imagery; close reading</td><td>How does the text create meaning?</td><td>Frost, <i>The Road Not Taken</i></td></tr>
+<tr><td><b>Historical / Biographical</b></td><td>Author's life, historical period</td><td>How does history/life shape the text?</td><td>Dickens, <i>Great Expectations</i></td></tr>
+<tr><td><b>Structuralism &amp; Semiotics</b></td><td>Underlying structures, signs, binary oppositions</td><td>What systems produce meaning?</td><td>Propp: 31 functions in Russian folktales</td></tr>
+<tr><td><b>Psychoanalytic</b></td><td>Unconscious desires, repression (Freud, Lacan)</td><td>What psychological conflicts are hidden?</td><td><i>Hamlet</i> (Oedipal reading)</td></tr>
+<tr><td><b>Feminist</b></td><td>Gender, patriarchy, women's marginalisation</td><td>How are women and gender represented?</td><td>Gilman, <i>The Yellow Wallpaper</i></td></tr>
+<tr><td><b>Marxist</b></td><td>Class struggle, economic power, ideology</td><td>Whose interests does the text serve?</td><td>Orwell, <i>Animal Farm</i></td></tr>
+<tr><td><b>New Historicism / Cultural Materialism</b></td><td>Text and history shape each other; power structures</td><td>How does history shape the text?</td><td>Shakespeare, <i>The Tempest</i> (colonialism)</td></tr>
+<tr><td><b>Reader-Response</b></td><td>Reader creates meaning; many readings</td><td>How does the reader construct meaning?</td><td>Conrad, <i>Heart of Darkness</i></td></tr>
+<tr><td><b>Postcolonial</b></td><td>Race, colonialism, identity, hybridity, resistance</td><td>How does the text represent colonialism and resistance?</td><td>Achebe, <i>Things Fall Apart</i></td></tr>
+<tr><td>Poststructuralism / Ecocriticism</td><td>Instability of meaning / nature and environment</td><td>Is meaning ever fixed? / How is the environment represented?</td><td>(table only)</td></tr></table></div>
+<details><summary>Analytical toolkit: 10 questions to ask a text</summary><ol><li>What does it reveal about society?</li><li>How is power represented?</li><li>How are women and men represented?</li><li>Which ideologies are promoted or challenged?</li><li>What psychological conflicts shape the characters?</li><li>How does language construct meaning?</li><li>Whose voice is heard or silenced?</li><li>How does historical context influence it?</li><li>How does the reader take part?</li><li>What alternative interpretations exist?</li></ol></details>
+<div class="ar fc"><b>🎯 باختصار</b><ul><li>الشكلانية: النص وحده. التاريخية/السيرية: حياة الكاتب وعصره. البنيوية: البُنى والعلامات. التحليل النفسي: اللاوعي (فرويد).</li><li>النسوية: الجنس والسلطة الأبوية. الماركسية: الطبقة والأيديولوجيا. التاريخانية الجديدة: النص والتاريخ يتبادلان التأثير. استجابة القارئ: القارئ يصنع المعنى. ما بعد الاستعمار: الاستعمار والهوية.</li></ul></div>
+
+<h2 id="d">🔴 4. Modernism</h2>
+<div class="def"><b>Definition:</b> a revolutionary literary movement (early–mid 20th c.) that broke with traditional forms and explored <b>subjectivity, fragmentation and experimental narrative</b>. Strongest between the two World Wars.</div>
+<h3>7 historical causes</h3>
+<div class="tw"><table><tr><th>Cause</th><th>Effect on literature</th></tr>
+<tr><td>1. Industrial Revolution &amp; urbanisation</td><td>Alienation, anonymity → new forms</td></tr>
+<tr><td>2. World War I (1914–1918)</td><td>Lost faith in progress; disillusionment, trauma</td></tr>
+<tr><td>3. Philosophy &amp; science</td><td>Freud (unconscious), Einstein (relativity), existentialism → subjective consciousness, non-linear time</td></tr>
+<tr><td>4. Decline of religious and social certainties</td><td>Crisis of meaning and identity</td></tr>
+<tr><td>5. Mass culture and media</td><td>Newspapers, advertising, film change perception of reality</td></tr>
+<tr><td>6. Political turmoil</td><td>Revolutions, fall of empires (Austro-Hungarian, Ottoman, Russian)</td></tr>
+<tr><td>7. Colonial encounters</td><td>Contact with non-Western arts; primitivism, new techniques</td></tr></table></div>
+<h3>Key characteristics</h3>
+<ul><li><b>Rejection of traditional forms</b> (Victorian and realist conventions).</li><li><b>Experimentation:</b> stream of consciousness, multiple perspectives, free verse.</li><li><b>Subjectivity and interior focus</b> over external action.</li><li><b>Ambiguity and uncertainty</b>; open endings.</li><li><b>Symbolism and allusion</b>; <b>critique of social norms</b> (alienation, disillusionment).</li></ul>
+<div class="tw"><table><tr><th>Writer</th><th>Known for</th></tr>
+<tr><td>James Joyce</td><td><i>Ulysses</i>: stream of consciousness, mythological allusions</td></tr>
+<tr><td>Virginia Woolf</td><td><i>Mrs Dalloway</i>, <i>To the Lighthouse</i>: interiority, fragmented time</td></tr>
+<tr><td>T. S. Eliot</td><td><i>The Waste Land</i>: montage of voices, allusions, fragmentation</td></tr>
+<tr><td>Hemingway</td><td>Minimalist prose; "iceberg theory"</td></tr>
+<tr><td>Faulkner</td><td><i>The Sound and the Fury</i>: non-linear time, multiple narrators</td></tr>
+<tr><td>Kafka</td><td><i>The Metamorphosis</i>: alienation, absurd</td></tr>
+<tr><td>Ezra Pound</td><td>Imagism, <i>The Cantos</i></td></tr>
+<tr><td>D. H. Lawrence</td><td>Sexuality and instincts (<i>Lady Chatterley's Lover</i>)</td></tr></table></div>
+<h3>Traditional vs modernist literature</h3>
+<div class="tw"><table><tr><th>Traditional</th><th>Modernist</th></tr>
+<tr><td>Chronological storytelling</td><td>Non-linear narrative</td></tr><tr><td>One authoritative narrator</td><td>Multiple or unreliable narrators</td></tr><tr><td>Logical plot</td><td>Fragmented plot</td></tr><tr><td>External events</td><td>Internal consciousness</td></tr><tr><td>Stable identity</td><td>Fragmented identity</td></tr><tr><td>Clear conclusions</td><td>Ambiguous / open endings</td></tr><tr><td>Linear time</td><td>Psychological, subjective time</td></tr><tr><td>Direct exposition</td><td>Symbolism, allusion, indirect meaning</td></tr></table></div>
+<p class="sub">Not an absolute division: earlier writers also experimented. Modernism is more intense and systematic.</p>
+<div class="ar fc"><b>🎯 باختصار</b><ul><li>الحداثة = كسر التقاليد + التركيز على الداخل (الوعي) + التفكك + الغموض. أسبابها: الحرب العالمية الأولى، فرويد وأينشتاين، المدن، تراجع الدين، الإعلام، الاضطراب السياسي، الاستعمار.</li></ul></div>
+
+<h2 id="e">🔴 5. Modernist techniques (15)</h2>
+<div class="tw"><table><tr><th>Technique</th><th>Meaning</th></tr>
+<tr><td><b>Stream of consciousness</b></td><td>Continuous flow of thoughts, feelings, memories (Woolf, Joyce)</td></tr>
+<tr><td><b>Interior monologue</b></td><td>Private thoughts presented directly, "as if we hear the character think"</td></tr>
+<tr><td><b>Fragmentation</b></td><td>Disconnected scenes, voices, images</td></tr>
+<tr><td><b>Non-linear narrative</b></td><td>Events out of chronological order (flashbacks)</td></tr>
+<tr><td><b>Multiple perspectives</b></td><td>Different characters' viewpoints on the same event</td></tr>
+<tr><td><b>Unreliable narrator</b></td><td>Account cannot be fully trusted</td></tr>
+<tr><td><b>Free indirect discourse</b></td><td>Third-person narration blended with a character's thoughts, no "she thought"</td></tr>
+<tr><td><b>Symbolism</b></td><td>Objects/places/colours stand for deeper ideas</td></tr>
+<tr><td><b>Mythological method</b></td><td>Ancient myths structure modern life (Joyce's <i>Ulysses</i> and Homer's <i>Odyssey</i>)</td></tr>
+<tr><td><b>Allusion &amp; intertextuality</b></td><td>References to other works; links between texts</td></tr>
+<tr><td><b>Experimental language / syntax</b></td><td>Incomplete sentences, odd punctuation, invented words</td></tr>
+<tr><td><b>Juxtaposition</b></td><td>Contrasting elements side by side</td></tr>
+<tr><td><b>Open endings &amp; ambiguity</b></td><td>No clear resolution; several meanings</td></tr>
+<tr><td><b>Temporal distortion</b></td><td>Psychological time ≠ clock time</td></tr>
+<tr><td><b>Psychological realism</b></td><td>Inner life: emotions, fears, unconscious motives</td></tr></table></div>
+<h3>Don't confuse these pairs ⭐ likely</h3>
+<div class="tw"><table><tr><th>Pair</th><th>Difference</th></tr>
+<tr><td>Stream of consciousness vs interior monologue</td><td>Broader flow of mind vs direct private thoughts</td></tr>
+<tr><td>Fragmentation vs non-linear</td><td>Disconnected elements vs order of events</td></tr>
+<tr><td>Multiple perspectives vs unreliable narrator</td><td>Different viewpoints vs a questionable account</td></tr>
+<tr><td>Interior monologue vs free indirect discourse</td><td>Thoughts presented directly vs blended into third-person narration</td></tr>
+<tr><td>Psychological realism vs stream of consciousness</td><td>Exploring inner experience vs a particular technique for the flow of thought</td></tr>
+<tr><td>Open ending vs ambiguity</td><td>Outcome unresolved vs several possible meanings</td></tr></table></div>
+<details><summary>How to analyse a modernist text (10 questions)</summary><p>Narrative structure · point of view · consciousness · time · language · symbolism · intertextuality · ambiguity · psychology · purpose (how techniques show the instability of modern life).</p></details>
+
+<h2 id="f">🟠 6. James Joyce, "The Dead" (1914)</h2>
+<div class="def"><b>Facts:</b> last and longest story of <i>Dubliners</i> (1914). Dublin, early 20th c.; Christmas party of <b>Kate and Julia Morkan</b> and niece <b>Mary Jane</b>.</div>
+<h3>Summary</h3>
+<ol><li><b>Gabriel Conroy</b> (teacher, literary reviewer, self-conscious) arrives with wife <b>Gretta</b>. <b>Lily</b>, the caretaker's daughter, answers his remark about marriage bitterly; he embarrasses himself and gives her money.</li><li><b>Miss Ivors</b> (Irish nationalist) criticises him for writing in a pro-British paper and for not caring about Irish language; he refuses to visit the <b>Aran Islands</b>.</li><li>Music; Gabriel gives the polite after-dinner speech praising hospitality and tradition.</li><li>At the hotel, Gretta is moved by a song: it reminds her of <b>Michael Furey</b>, a sick boy from Galway who died after standing in the cold to see her.</li><li>Gabriel feels jealousy and insecurity, then an <b>epiphany</b>: the <b>snow</b> falls "upon all the living and the dead".</li></ol>
+<div class="tw"><table><tr><th>Character</th><th>Significance</th></tr>
+<tr><td>Gabriel Conroy</td><td>Protagonist; moves from vanity to self-awareness</td></tr><tr><td>Gretta</td><td>Her past (Michael Furey) is unknown to Gabriel</td></tr><tr><td>Michael Furey</td><td>Never appears, but his memory shapes the ending</td></tr><tr><td>Kate, Julia, Mary Jane</td><td>Tradition, hospitality, older Ireland</td></tr><tr><td>Miss Ivors</td><td>Irish nationalism challenges Gabriel</td></tr><tr><td>Lily</td><td>Social difference; criticism of men</td></tr></table></div>
+<p><b>Themes:</b> death and mortality · memory and the past · love and jealousy · isolation · Irish identity and nationalism · paralysis and self-realisation.</p>
+<p><b>Modernist techniques:</b> epiphany · interior reflection · symbolism (snow) · free indirect discourse · irony (a speech on hospitality, yet he does not understand his wife) · flashback · psychological realism · symbolic setting (party = tradition, hotel = private revelation).</p>
+<div class="def"><b>The snow means:</b> death (graves) · universality (falls on everyone) · memory · isolation (silence) · self-realisation.</div>
+<details><summary>Theories applied to "The Dead" ⭐</summary><ul><li><b>Modernism/Formalism:</b> epiphany, fragmentation, subjective consciousness.</li><li><b>Psychoanalytic:</b> repression, anxiety, self-doubt in Gabriel and Gretta's marriage.</li><li><b>Feminist:</b> women's constraints and silencing; Lily overworked; Gretta and the idealised dead man.</li><li><b>Marxist:</b> class and money (tip to Lily, the cheque, servants).</li><li><b>Reader-response:</b> the ambiguous ending is for the reader to decide.</li><li><b>Deconstruction:</b> the snow collapses the boundary between living and dead.</li></ul></details>
+<details><summary>Suggested questions (tap for key points)</summary><ol><li><b>Why is Gabriel psychologically complex?</b> Pride, nervousness, need for approval, then jealousy and humility.</li><li><b>Michael Furey and the marriage:</b> shows Gabriel never fully knew Gretta; he may never have inspired such love.</li><li><b>Snow:</b> see box above.</li><li><b>Epiphany:</b> sudden realisation of his limited understanding of love, life and death.</li><li><b>Modernist features:</b> interiority, symbolism, ambiguity, free indirect discourse.</li><li><b>Miss Ivors:</b> tension between Irish nationalism and European/British cultural influences.</li></ol></details>
+<div class="ar fc"><b>🎯 باختصار</b><ul><li>جابرييل كونروي يكتشف عبر قصة مايكل فيوري أنه لا يعرف زوجته جيداً. الثلج = الموت والذاكرة والعالمية. اللحظة الأخيرة = <b>epiphany</b> (إدراك مفاجئ).</li></ul></div>
+
+<h2 id="g">🟠 7. Joseph Conrad, <i>Heart of Darkness</i> (1899)</h2>
+<div class="def"><b>Facts:</b> serialised in <i>Blackwood's Magazine</i> (1899), then a novella. Set in the <b>Congo Free State</b> (King Leopold II). Narrator <b>Charles Marlow</b> goes to find <b>Kurtz</b>, an ivory trader.</div>
+<h3>Plot stages</h3>
+<ol><li><b>Frame narrative:</b> unnamed narrator on a ship on the <b>Thames</b>; Marlow tells his story.</li><li>Hired by an ivory trading company; steamboat up the <b>Congo River</b>.</li><li><b>Outer station:</b> exploitation; "civilising mission" exposed as a facade.</li><li>Journey to the <b>Inner Station</b>; stories of Kurtz, a god-like ruler.</li><li>Kurtz, ill and mad, dies: <b>"The horror! The horror!"</b></li><li>Marlow returns and <b>lies</b> to Kurtz's fiancée (the <b>Intended</b>): "He said your name."</li></ol>
+<div class="tw"><table><tr><th>Character</th><th>Role</th></tr>
+<tr><td>Marlow</td><td>Narrator; reflective, alienated, morally disillusioned; the reader's lens</td></tr>
+<tr><td>Kurtz</td><td>Idealist turned tyrant; mirror of European colonialism and corrupting power</td></tr>
+<tr><td>The Intended</td><td>European ideal of womanhood; ignorance of the truth</td></tr>
+<tr><td>The Helmsman</td><td>Tragic victim</td></tr></table></div>
+<h3>Themes</h3>
+<ul><li><b>Imperialism and colonialism:</b> hypocrisy of the civilising mission.</li><li><b>Darkness of the human soul:</b> civilisation is a thin veneer.</li><li><b>Ambiguity of good and evil.</b></li><li><b>Journey as metaphor</b> (outer river = inner psyche).</li><li><b>Alienation and isolation.</b></li><li><b>Corruption of power.</b></li></ul>
+<h3>Style and symbols</h3>
+<p><b>Framed narrative</b> (outer narrator + Marlow), dense, poetic, ambiguous language, repetition. <b>Symbols:</b> the Congo River (unknown, human psyche) · "the horror" · the wilderness (primal instincts) · the Intended and women (European ideals vs reality).</p>
+<h3>Why modernist?</h3>
+<p>Disillusionment with civilisation · alienation · darkness of the psyche · framed, non-linear narrative · fragmented time and memory · absurdity of imperialism · symbolism and ambiguity.</p>
+<h3>Achebe's critique ⭐ (postcolonial)</h3>
+<ul><li>In <b>"An Image of Africa"</b>, <b>Chinua Achebe</b> calls the book "an offensive and deplorable book": Africans are silent, faceless, animal-like, a <b>foil</b> for Europe.</li><li>Defenders: Conrad's real target is the dehumanising effect of colonialism on colonisers and colonised.</li><li>"The horror" is ambiguous: a condemnation of imperial cruelty, or a universal view of evil that may hide the colonised people's suffering.</li><li>Later: adaptations (<i>Apocalypse Now</i>), a "living text".</li></ul>
+<div class="ar fc"><b>🎯 باختصار</b><ul><li>رحلة مارلو في نهر الكونغو = رحلة إلى داخل النفس. كيرتز يمثل فساد السلطة المطلقة. "الرسالة الحضارية" قناع. أتشيبي ينتقد الرواية بسبب تصوير الأفارقة بلا صوت.</li></ul></div>
+
+<h2 id="h">🟠 8. Frederick Douglass, <i>Narrative of the Life of Frederick Douglass, an American Slave</i> (1845)</h2>
+<div class="def"><b>Genre:</b> autobiography and <b>slave narrative</b>. Published 1845 by the Anti-Slavery Office, Boston, "<b>Written by Himself</b>", when Douglass was about 27. Preface by <b>William Lloyd Garrison</b>.</div>
+<h3>Biography</h3>
+<div class="tw"><table><tr><th>Date</th><th>Event</th></tr>
+<tr><td>c. 1818</td><td>Born Frederick Augustus Washington <b>Bailey</b>, Talbot County, Maryland; mother Harriet Bailey</td></tr><tr><td>1838</td><td>Escapes slavery</td></tr><tr><td>1841</td><td>Begins speaking for abolitionists</td></tr><tr><td>1845</td><td>Publishes the <i>Narrative</i></td></tr><tr><td>1847</td><td>Founds <i>The North Star</i></td></tr><tr><td>1848</td><td>Seneca Falls women's rights convention</td></tr><tr><td>1855 / 1881</td><td><i>My Bondage and My Freedom</i> / <i>Life and Times</i></td></tr><tr><td>1895</td><td>Dies in Washington, D.C.</td></tr></table></div>
+<h3>Why he wrote it (5 purposes)</h3>
+<ol><li>Expose the reality of slavery.</li><li>Defend the humanity of enslaved people.</li><li>Challenge racist arguments.</li><li>Support abolitionism.</li><li>Establish authorship and credibility ("Written by Himself").</li></ol>
+<p><b>Slave narrative:</b> first-person account by a formerly enslaved person: suffering, education, desire for freedom, criticism of slaveholders, assertion of humanity.</p>
+<h3>Chapters at a glance</h3>
+<div class="tw"><table><tr><th>Ch.</th><th>Key content</th><th>Key idea</th></tr>
+<tr><td>1</td><td>Unknown birth date and father; mother Harriet; <b>Aunt Hester</b> whipped by overseer <b>Mr Plummer</b></td><td>Slavery denies identity and family</td></tr>
+<tr><td>2</td><td>Colonel Edward Lloyd's plantation; slave songs</td><td>Songs express sorrow, not happiness</td></tr>
+<tr><td>3</td><td>Lloyd's garden; punishment, surveillance</td><td>Power controls daily life</td></tr>
+<tr><td>4</td><td>Overseer <b>Austin Gore</b> shoots <b>Demby</b></td><td>Institutional injustice, no legal protection</td></tr>
+<tr><td>5</td><td>Sent to Baltimore, to <b>Hugh and Sophia Auld</b></td><td>Turning point for his development</td></tr>
+<tr><td>6</td><td>Sophia teaches the alphabet; Hugh objects</td><td>Education threatens slavery</td></tr>
+<tr><td>7</td><td>Self-education; <i>The Columbian Orator</i></td><td>Literacy brings awareness and pain</td></tr>
+<tr><td>8</td><td>Property valuation; abandoned grandmother</td><td>Commodification of humans</td></tr>
+<tr><td>9</td><td><b>Thomas Auld</b>; his religious conversion makes him crueller</td><td>Religious hypocrisy</td></tr>
+<tr><td>10</td><td><b>Edward Covey</b>, "slave breaker"; two-hour fight; failed escape plan</td><td>Recovery of dignity and agency</td></tr>
+<tr><td>11</td><td>Escape 1838 to New York; New Bedford; marries <b>Anna Murray</b>; hides escape details</td><td>Freedom is a beginning</td></tr></table></div>
+<h3>Major themes</h3>
+<ul><li><b>Freedom and dignity</b> · <b>education and intellectual liberation</b> (slaveholders fear literacy) · <b>identity and self-definition</b> (authorship).</li><li><b>Violence and dehumanisation</b> in 5 forms: physical, psychological, intellectual, social, institutional.</li><li><b>Family separation</b> · <b>religion and hypocrisy</b> (true Christianity vs slaveholders' religion) · <b>resistance and agency</b>.</li></ul>
+<h3>Literary devices</h3>
+<div class="tw"><table><tr><th>Device</th><th>Function</th></tr><tr><td>First-person narration</td><td>Authenticity, testimony</td></tr><tr><td>Imagery</td><td>Makes brutality visible</td></tr><tr><td>Symbolism</td><td>Literacy = intellectual freedom</td></tr><tr><td>Contrast / Irony</td><td>Freedom vs slavery; exposes hypocrisy</td></tr><tr><td>Pathos</td><td>Empathy (family separation, punishment)</td></tr><tr><td>Rhetoric / testimony</td><td>Persuades; historical evidence</td></tr></table></div>
+<h3>Key passages</h3>
+<ul><li><b>Hugh Auld (ch. 6):</b> teaching him to read would make him unmanageable → literacy = independence. (The lesson says to treat the original racist term as evidence of slavery's dehumanising discourse.)</li><li><b>Ch. 7:</b> literacy "had given me a view of my wretched condition, without the remedy" → <b>paradox of knowledge</b>: awareness brings pain and desire for liberation.</li><li><b>Ch. 10:</b> Covey fight = psychological turning point.</li><li><b>Ch. 11:</b> simile of the unarmed mariner rescued by a friendly man-of-war → relief and security.</li></ul>
+<div class="def"><b>Intellectual development:</b> Enslavement → Intellectual awakening → Critical consciousness → Resistance → Freedom and self-representation.</div>
+<div class="ar fc"><b>🎯 باختصار</b><ul><li>"Written by Himself" = إثبات التأليف والسلطة والحق في الكلام. التعليم = أداة مقاومة (هيو أولد يخاف من القراءة). مواجهة كوفي = استعادة الكرامة. الهروب 1838 = بداية الحرية، لا نهايتها.</li></ul></div>
+<details><summary>Practice: discussion questions and essay</summary><ol><li>Why is Douglass influential? (writer, speaker, abolitionist, testimony.)</li><li>Why is education dangerous to slaveholders? (knowledge → critical thinking → resistance.)</li><li>Why does he criticise slaveholders' religion? (hypocrisy: Thomas Auld.)</li><li>Why does family separation dehumanise? (bonds destroyed, people treated as property.)</li><li>Why is "Written by Himself" important? (authorship and credibility.)</li></ol><p><b>Essay (250–300 words):</b> "Education is not merely a means of acquiring knowledge but also an instrument of resistance and emancipation." Plan: intro → Hugh Auld's fear (ch. 6) → <i>Columbian Orator</i> and paradox (ch. 7) → Covey and agency (ch. 10) → authorship ("Written by Himself") → conclusion.</p></details>
+
+<h2 id="i">🔴 9. Self-test</h2>
+<details><summary>Quick questions (try first, then open)</summary><ol>
+<li><b>Name 3 movements.</b> Realism, Romanticism, Modernism (also Classicism, Naturalism, Symbolism, Postcolonialism).</li>
+<li><b>Name 3 theories.</b> Marxist, Feminist, Psychoanalytic (also Formalism, Reader-Response, Postcolonial…).</li>
+<li><b>Realism vs Naturalism?</b> Everyday life objectively vs a harsher scientific view (heredity, environment).</li>
+<li><b>Name 3 modernist techniques.</b> Stream of consciousness, fragmentation, multiple perspectives.</li>
+<li><b>Main cause of modernism?</b> World War I (plus Freud, Einstein, urbanisation…).</li>
+<li><b>What is an epiphany in "The Dead"?</b> Gabriel's sudden insight at the snow.</li>
+<li><b>What does the snow symbolise?</b> Death, universality, memory, isolation, self-realisation.</li>
+<li><b>Kurtz's last words?</b> "The horror! The horror!"</li>
+<li><b>Who criticised Conrad as racist, and in which essay?</b> Chinua Achebe, "An Image of Africa".</li>
+<li><b>Which theory reads Heart of Darkness through colonialism?</b> Postcolonial criticism.</li>
+<li><b>Which theory asks "whose interests does the text serve?"</b> Marxism.</li>
+<li><b>Why "Written by Himself"?</b> It asserts Douglass's authorship and authority.</li>
+<li><b>What did the Covey fight restore?</b> His dignity and agency.</li></ol></details>
+<p class="sub">Good luck! 🍀 Based on Dr. Boussebha's Literature L3/S1 lessons.</p>
+</main>
+<button id="up" aria-label="Back to top" onclick="scrollTo({top:0,behavior:'smooth'})">⬆</button>
+<script>
+(function(){
+var main=document.querySelector("main");
+[].slice.call(main.querySelectorAll(":scope > h2")).forEach(function(h){
+ var d=document.createElement("details");d.className="sec";d.id=h.id;h.removeAttribute("id");
+ var s=document.createElement("summary");h.parentNode.insertBefore(d,h);s.appendChild(h);d.appendChild(s);
+ var n=d.nextSibling;while(n&&!(n.nodeType===1&&n.tagName==="H2")){var nx=n.nextSibling;d.appendChild(n);n=nx}
+ if(d.id==="focus")d.open=true;
+});
+function go(id){var e=document.getElementById(id);if(e){if(e.tagName==="DETAILS")e.open=true;setTimeout(function(){e.scrollIntoView({behavior:"smooth",block:"start"})},40)}}
+[].forEach.call(document.querySelectorAll("nav a"),function(a){a.addEventListener("click",function(ev){ev.preventDefault();var id=a.getAttribute("href").slice(1);go(id);history.replaceState(null,"","#"+id)})});
+function all(v){[].forEach.call(document.querySelectorAll("details.sec"),function(d){d.open=v})}
+document.getElementById("oa").onclick=function(){all(true)};document.getElementById("ca").onclick=function(){all(false)};
+addEventListener("beforeprint",function(){all(true)});
+if(location.hash)go(location.hash.slice(1));
+var b=document.getElementById("bar"),p=document.getElementById("pct");
+function f(){var h=document.documentElement.scrollHeight-innerHeight,v=h>0?Math.min(100,Math.round(scrollY/h*100)):0;b.style.width=v+"%";p.textContent=v+"%"}
+addEventListener("scroll",f,{passive:true});f();
+})();
+</script>
+
+</body>
+</html>
