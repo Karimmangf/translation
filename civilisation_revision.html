@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Civilisation, Culture and Interculturality 1 – Revision</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#1d2330;--mut:#5b6475;--card:#fff;--line:#e3e0d8;--ac:#1f5fbf;--arbg:#eef6ee;--arln:#2e8b57;--exbg:#fff6e0;--exln:#d99a00;--fcbg:#eaf1fc;--fcln:#1f5fbf;--hot:#c0392b;--nope:#7a7f8c}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#14171d;--fg:#e8eaf0;--mut:#a3abbb;--card:#1c212b;--line:#2d3442;--ac:#7fb0ff;--arbg:#17261d;--arln:#4cc487;--exbg:#2a2412;--exln:#e0b13a;--fcbg:#162235;--fcln:#7fb0ff;--hot:#ff8a7a;--nope:#98a0b0}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#14171d;--fg:#e8eaf0;--mut:#a3abbb;--card:#1c212b;--line:#2d3442;--ac:#7fb0ff;--arbg:#17261d;--arln:#4cc487;--exbg:#2a2412;--exln:#e0b13a;--fcbg:#162235;--fcln:#7fb0ff;--hot:#ff8a7a;--nope:#98a0b0}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.65 Georgia,"Times New Roman",serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--card);border-bottom:1px solid var(--line);padding:8px 16px;font:600 15px system-ui,sans-serif;display:flex;justify-content:space-between;gap:8px}
+#bar{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:var(--ac)}
+main{max-width:760px;margin:0 auto;padding:20px 16px 80px}
+h1{font-size:1.9em;line-height:1.2;margin:.4em 0 .2em}
+h2{font-size:1.45em;margin:2.2em 0 .4em;padding-top:.6em;border-top:2px solid var(--line);color:var(--ac)}
+h3{font-size:1.1em;margin:1.4em 0 .3em}
+p,li{margin:.5em 0}
+.sub{color:var(--mut);font-family:system-ui,sans-serif;font-size:.9em}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0;font:14px system-ui,sans-serif}
+nav a{padding:5px 10px;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--ac);text-decoration:none;text-align:center;line-height:1.35}
+.na{font:13px "Segoe UI",Tahoma,Arial,sans-serif;color:var(--arln)}
+#up{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ac);font-size:20px;cursor:pointer;z-index:12;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.aq{display:block;direction:rtl;text-align:right;font:15px/1.6 "Segoe UI",Tahoma,Arial,sans-serif;color:var(--arln);margin-top:3px}
+.tag{display:inline-block;font:700 12px system-ui,sans-serif;padding:2px 8px;border-radius:99px;vertical-align:middle;margin-left:6px;color:#fff;background:var(--hot)}
+.tag.no{background:var(--nope)}
+.ar{direction:rtl;text-align:right;background:var(--arbg);border-right:5px solid var(--arln);padding:10px 14px;border-radius:8px;margin:12px 0;font:17px/1.9 "Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif}
+.ar>b:first-child{display:block;color:var(--arln);margin-bottom:4px}
+.ar .it{padding:5px 0;border-bottom:1px dashed var(--line)}.ar .it:last-child{border-bottom:0}
+.ar .it b{color:var(--fg)}
+.fc{background:var(--fcbg);border-right-color:var(--fcln)}.fc>b:first-child{color:var(--fcln)}.fc li{margin:3px 0}
+.ar ul{padding-right:20px;padding-left:0;margin:4px 0}
+.ex{background:var(--exbg);border-left:5px solid var(--exln);padding:8px 14px;border-radius:8px;margin:10px 0}
+.def{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--ac);padding:8px 14px;border-radius:8px;margin:10px 0}
+.tw{overflow-x:auto;margin:10px 0}
+table{border-collapse:collapse;width:100%;min-width:480px;font:15px/1.45 system-ui,sans-serif;background:var(--card)}
+th,td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:var(--bg)}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 14px;margin:10px 0}
+summary{cursor:pointer;font-weight:700;font-family:system-ui,sans-serif}
+@media print{header,#up{display:none}}
+
+.sec{border:0!important;background:none!important;padding:0!important;margin:0!important}
+.sec>summary{list-style:none;display:block;font-weight:400!important;cursor:pointer}
+.sec>summary::-webkit-details-marker{display:none}
+.sec>summary h2{margin:14px 0 0;padding:10px 0 8px}
+.sec>summary h2::after{content:" ▸";font-size:.7em;color:var(--mut)}
+.sec[open]>summary h2::after{content:" ▾"}
+.ctl{display:flex;gap:8px;margin:6px 0 14px;font:14px system-ui,sans-serif}
+.ctl button{padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ac);cursor:pointer}
+.leg{font:14px/1.7 system-ui,sans-serif}
+</style>
+</head>
+<body>
+<header><span>🇬🇧 Civilisation – Revision</span><span id="pct">0%</span><i id="bar"></i></header>
+<main>
+<h1>Civilisation, Culture and Interculturality 1</h1>
+<p class="sub">Britain in the Twentieth Century · Course: Benmarouf · English first, Arabic notes in the green boxes · 🎯 blue boxes = what to focus on · <span class="tag">⭐ in last year's test</span> = a question on this topic came last year.</p>
+
+<div class="ar fc"><b>👋 كيف أستعمل هذه الصفحة؟</b>
+<div class="it"><b>1.</b> اضغط على زر القسم في الأسفل للانتقال مباشرة إليه.</div>
+<div class="it"><b>2.</b> ابدأ بقسم <b>"اختبار السنة الماضية"</b>: فيه الـ 20 سؤالاً مع الأجوبة، وتغطي المحاضرات 1 إلى 4 فقط.</div>
+<div class="it"><b>3.</b> كل محاضرة فيها: الأحداث، الفكرة الثقافية، المصطلحات، وأجوبة أسئلة الدرس. اضغط على السؤال لتظهر الإجابة.</div>
+<div class="it"><b>4.</b> زر <b>⬆</b> يعيدك إلى الأعلى.</div></div>
+
+<p class="sub"><b>👇 Tap a button to jump · اضغط للانتقال</b></p>
+<nav>
+<a href="#focus">🧭 Start here<br><span class="na">ابدأ من هنا</span></a><a href="#t">🔴 ⭐ Last year's test<br><span class="na">اختبار السنة الماضية</span></a><a href="#k">🔴 Key concepts<br><span class="na">المفاهيم الأساسية</span></a><a href="#s1">🔴 1 Edwardian Era<br><span class="na">العصر الإدواردي</span></a><a href="#s2">🔴 2 WWI: War<br><span class="na">الحرب العالمية 1</span></a><a href="#s3">🔴 3 WWI: Memory<br><span class="na">الذاكرة والنهاية</span></a><a href="#s4">🔴 4 Inter-war (1)<br><span class="na">بين الحربين 1</span></a><a href="#s5">🟠 5 Inter-war (2)<br><span class="na">بين الحربين 2</span></a><a href="#s6">🟠 6 WWII<br><span class="na">الحرب العالمية 2</span></a><a href="#s7">🟠 7 Post-war<br><span class="na">ما بعد الحرب</span></a><a href="#s8">🟠 8 Immigration<br><span class="na">الهجرة</span></a><a href="#tl">🔴 Timeline<br><span class="na">التسلسل الزمني</span></a><a href="#r">🟢 Reading list<br><span class="na">المراجع</span></a>
+</nav>
+<div class="ctl"><button id="oa">Open all · فتح الكل</button><button id="ca">Close all · طي الكل</button></div>
+
+<h2 id="focus">🧭 Start here: what to focus on</h2>
+<div class="ar fc"><b>🎯 من أين أبدأ؟</b><ul><li><b>🔴 أساسي:</b> اختبار السنة الماضية (20 سؤالاً: 5 من كل محاضرة من 1 إلى 4)، ثم المصطلحات والكلمات الغامقة في "Key events" في المحاضرات 1–4، ثم المفاهيم الأساسية.</li><li><b>🟠 مهم:</b> المحاضرات 5–8 بالطريقة نفسها، لأن الامتحان قد يسأل عن أي شيء.</li><li><b>🟢 للتعمق:</b> "Cultural focus" والمراجع. اقرأها بعد أن تحفظ الأساسيات.</li></ul></div>
+<p class="leg"><b>🔴 Must know</b>: it was in the test, or everything else depends on it.<br><b>🟠 Should know</b>: very likely in the exam.<br><b>🟢 Nice to know</b>: background, for longer answers.<br>Nothing was removed. The colours only tell you the order to study in. Tap a section title to open or close it.</p>
+<h3>Study order</h3>
+<div class="tw"><table><tr><th>Step</th><th>What to do</th><th>Priority</th></tr>
+<tr><td>1</td><td>Read the 20 test answers once, then hide the answers and test yourself</td><td>🔴</td></tr>
+<tr><td>2</td><td>Sessions 1–4: learn the <b>Key terms</b> table (cover the meaning) and the <b>bold</b> names and dates in Key events</td><td>🔴</td></tr>
+<tr><td>3</td><td>Key concepts table (culture, civilisation, stereotype, othering, identity, Byram)</td><td>🔴</td></tr>
+<tr><td>4</td><td>Sessions 5–8: same method (terms, bold names)</td><td>🟠</td></tr>
+<tr><td>5</td><td>Open each "Questions from the lesson" and answer aloud before reading the answer</td><td>🟠</td></tr>
+<tr><td>6</td><td>Cultural focus boxes and reading list, for essay or discussion questions</td><td>🟢</td></tr></table></div>
+<h3>Top facts per session (the one-minute version)</h3>
+<ol>
+<li><b>Edwardian:</b> Edward VII · pensions, free school meals, National Insurance · People's Budget → Parliament Act limits House of Lords · suffragettes (Emmeline Pankhurst) · "civilising mission" · Aliens Act (Jewish refugees).</li>
+<li><b>WWI:</b> Germany invades Belgium · Pals battalions · DORA · conscription and conscientious objectors · Windsor name · Chinese Labour Corps behind the lines · Easter Rising.</li>
+<li><b>After WWI:</b> armistice = stop fighting · vote: men 21+, women 30+ (unequal) · Cenotaph, Unknown Warrior, poppy · war poets Owen and Sassoon · Irish partition · "lost generation".</li>
+<li><b>Inter-war 1:</b> General Strike (coal) · Jarrow March (unemployment) · "two Britains" · BBC: inform, educate, entertain · Hollywood and jazz.</li>
+<li><b>Inter-war 2:</b> Gandhi · Statute of Westminster (Dominions) · Cable Street vs Mosley · Abdication (Wallis Simpson) · appeasement/Munich · Kindertransport.</li>
+<li><b>WWII:</b> evacuation · Dunkirk · Battle of Britain · Blitz · Blitz spirit / "People's War" myth · colour bar · internment · Beveridge Report.</li>
+<li><b>Post-war:</b> Labour landslide · NHS · five giants (Want, Disease, Ignorance, Squalor, Idleness) · nationalisation · India and Pakistan · Suez Crisis · Commonwealth.</li>
+<li><b>Immigration:</b> Windrush · Notting Hill riots · Race Relations Acts · Powell's "Rivers of Blood" · assimilation / integration / multiculturalism · Hall: identity "becoming" · Gilroy · Byram.</li></ol>
+<h2 id="t">🔴 ⭐ Last year's test: 20 questions with answers</h2>
+<p class="sub">The test had 20 MCQs (1 point each): <b>5 on session 1, 5 on session 2, 5 on session 3, 5 on session 4</b>. Sessions 5–8 were not tested, but may come this year.</p>
+<div class="ar fc"><b>🎯 ملاحظة مهمة</b><ul><li>الاختبار السابق: 5 أسئلة من كل محاضرة (1 إلى 4). المحاضرات 5 إلى 8 لم تُسأل، لكن راجعها أيضاً.</li><li>الأسئلة سهلة ومباشرة: تواريخ، أسماء، تعريفات. احفظ "المصطلحات" في كل محاضرة.</li></ul></div>
+<div class="tw"><table><tr><th>#</th><th>Question (short)</th><th>Answer</th><th>Session</th></tr>
+<tr><td>1</td><td>Edwardian era is named after…</td><td><b>C.</b> King Edward VII</td><td>1</td></tr>
+<tr><td>2</td><td>Reform helping elderly people</td><td><b>A.</b> Old age pensions</td><td>1</td></tr>
+<tr><td>3</td><td>Suffragettes were led by…</td><td><b>D.</b> Emmeline Pankhurst</td><td>1</td></tr>
+<tr><td>4</td><td>Parliament Act limited the power of…</td><td><b>B.</b> the House of Lords</td><td>1</td></tr>
+<tr><td>5</td><td>Edwardian attitude to the Empire</td><td><b>D.</b> A "civilising mission"</td><td>1</td></tr>
+<tr><td>6</td><td>Event that brought Britain into WWI</td><td><b>D.</b> Germany's invasion of Belgium</td><td>2</td></tr>
+<tr><td>7</td><td>"Pals" battalions were…</td><td><b>A.</b> friends, neighbours and workmates who volunteered together</td><td>2</td></tr>
+<tr><td>8</td><td>DORA gave the government power to…</td><td><b>C.</b> control many aspects of daily life in wartime</td><td>2</td></tr>
+<tr><td>9</td><td>Chinese Labour Corps worked…</td><td><b>B.</b> behind the lines on the Western Front</td><td>2</td></tr>
+<tr><td>10</td><td>A conscientious objector…</td><td><b>A.</b> refuses to fight for moral or religious reasons</td><td>2</td></tr>
+<tr><td>11</td><td>An armistice is…</td><td><b>C.</b> an agreement to stop fighting</td><td>3</td></tr>
+<tr><td>12</td><td>Representation of the People Act gave the vote to…</td><td><b>D.</b> all men over 21 and many women over 30</td><td>3</td></tr>
+<tr><td>13</td><td>Cenotaph and Unknown Warrior symbolise…</td><td><b>B.</b> national remembrance of the war dead</td><td>3</td></tr>
+<tr><td>14</td><td>The poppy is worn to…</td><td><b>B.</b> remember those who died in war</td><td>3</td></tr>
+<tr><td>15</td><td>Wilfred Owen and Siegfried Sassoon are…</td><td><b>C.</b> war poets</td><td>3</td></tr>
+<tr><td>16</td><td>General Strike linked to the…</td><td><b>D.</b> coal industry</td><td>4</td></tr>
+<tr><td>17</td><td>Jarrow March protested against…</td><td><b>B.</b> unemployment</td><td>4</td></tr>
+<tr><td>18</td><td>BBC public-service ideal</td><td><b>A.</b> inform, educate and entertain</td><td>4</td></tr>
+<tr><td>19</td><td>American influences in inter-war Britain</td><td><b>A.</b> Hollywood films and jazz</td><td>4</td></tr>
+<tr><td>20</td><td>"Regional divide" of the 1930s</td><td><b>C.</b> depressed industrial north (+ Wales, Scotland) vs prosperous south and Midlands</td><td>4</td></tr></table></div>
+
+<h2 id="k">🔴 Key concepts for the whole course</h2>
+<div class="tw"><table><tr><th>Concept</th><th>Meaning</th></tr>
+<tr><td><b>Culture</b><span class="aq">الثقافة</span></td><td>Shared values, habits, beliefs and ways of life of a group.</td></tr>
+<tr><td><b>Civilisation</b><span class="aq">الحضارة</span></td><td>The political, social, economic and cultural life of a society over time.</td></tr>
+<tr><td><b>Interculturality</b><span class="aq">التفاعل بين الثقافات</span></td><td>Contact, exchange and sometimes conflict between people of different cultures.</td></tr>
+<tr><td><b>Stereotype</b><span class="aq">الصورة النمطية</span></td><td>A fixed and simplified idea about a group.</td></tr>
+<tr><td><b>Othering</b><span class="aq">الإقصاء/التمييز</span></td><td>Presenting a group as "different" and inferior.</td></tr>
+<tr><td><b>Identity</b><span class="aq">الهوية</span></td><td>How individuals and groups see who they are; always changing (Hall).</td></tr>
+<tr><td><b>Intercultural competence</b><span class="aq">الكفاءة بين الثقافية</span></td><td>Knowledge, attitudes and skills to understand and interact with other cultures (Byram).</td></tr></table></div>
+
+<h2 id="s1">🔴 1. The Edwardian Era: Class, Empire and Reform <span class="tag">⭐ Q1–5</span></h2>
+<h3>Key events</h3>
+<ul><li>Victoria dies; <b>Edward VII</b> becomes king: a more relaxed, visible monarchy.</li><li>After the <b>Boer War</b>: calls for "national efficiency" (healthier, better-educated citizens).</li><li>Liberal reforms: <b>old age pensions, free school meals, National Insurance</b>.</li><li><b>People's Budget</b> conflict → <b>Parliament Act</b> limits the <b>House of Lords</b>.</li><li>Suffrage: peaceful <b>suffragists</b> vs militant <b>suffragettes</b> (<b>Emmeline Pankhurst</b>).</li><li>Labour Party and trade unions rise; <b>Home Rule</b> for Ireland divides the country.</li><li>Anglo-German naval race (<b>Dreadnought</b>); <b>Entente Cordiale</b> with France.</li><li><b>Aliens Act</b>: restricts entry of poor immigrants, mainly Jewish refugees from Eastern Europe.</li></ul>
+<div class="def"><b>Cultural focus:</b> class society (aristocracy / middle / working class, separate worlds) · Empire as identity (the <b>civilising mission</b>, imperial exhibitions) · gender: "separate spheres" challenged · stereotypes of colonised peoples, suspicion of Jewish immigrants, rivalry with Germany, friendship with France.</div>
+<div class="tw"><table><tr><th>Term</th><th>Meaning</th></tr><tr><td>Edwardian</td><td>Of the reign of Edward VII</td></tr><tr><td>Class system</td><td>Hierarchy based on birth, wealth and occupation</td></tr><tr><td>Welfare reform</td><td>Laws giving state help to the poor, old and sick</td></tr><tr><td>Suffrage</td><td>The right to vote</td></tr><tr><td>House of Lords</td><td>Unelected upper house of Parliament</td></tr><tr><td>Home Rule</td><td>Self-government for Ireland within the UK</td></tr><tr><td>Entente</td><td>Friendly understanding between states</td></tr><tr><td>Civilising mission</td><td>Belief that Europeans had a duty to "improve" other peoples</td></tr></table></div>
+<details><summary>Questions from the lesson (tap for answers)</summary><ol><li><b>Why is "golden summer" too simple?</b> Britain was rich and powerful, but society was divided by class, many workers lived in crowded towns on low wages, and women, Ireland and immigrants raised conflicts.</li><li><b>Two government responses:</b> pensions for the old; the fight against the House of Lords over taxation (also free meals, National Insurance).</li><li><b>Attitude to other peoples:</b> a duty to "civilise" them.</li><li><b>Poor Jewish refugees:</b> met suspicion; new laws (Aliens Act) limited their entry.</li></ol></details>
+<div class="ar fc"><b>🎯 باختصار</b><ul><li>العصر الإدواردي = عهد الملك إدوارد السابع. بريطانيا أكبر إمبراطورية لكن المجتمع منقسم طبقياً.</li><li>إصلاحات الليبراليين: معاشات التقاعد، وجبات مدرسية، التأمين الوطني. قانون البرلمان قلّص سلطة مجلس اللوردات.</li><li>القائدة الأبرز للمطالبات بالتصويت: إيميلين بانكهورست.</li><li>"المهمة الحضارية" = الاعتقاد بأن الأوروبيين عليهم "تحضير" الشعوب الأخرى.</li></ul></div>
+
+<h2 id="s2">🔴 2. Britain Goes to War: WWI, Front and Home <span class="tag">⭐ Q6–10</span></h2>
+<h3>Key events</h3>
+<ul><li>Assassination at <b>Sarajevo</b> + alliance system → war. <b>Germany invades Belgium</b> → Britain declares war.</li><li><b>Kitchener</b>: "Your Country Needs You"; <b>Pals battalions</b>.</li><li>Trench warfare on the <b>Western Front</b>; the <b>Somme</b> = symbol of mass loss.</li><li><b>DORA</b> gives the state wide powers over daily life. <b>Conscription</b> introduced; <b>conscientious objectors</b> refuse.</li><li>Women replace men in factories, transport, farms (munitions).</li><li>Propaganda, anti-German feeling; royal family becomes <b>Windsor</b>.</li><li><b>Easter Rising</b> in Dublin challenges British rule.</li></ul>
+<div class="def"><b>Cultural focus:</b> <b>total war</b> (state enters private life: rationing, censorship, propaganda) · community identity (Pals, shared grief) · <b>Empire at war</b>: India, Canada, Australia, New Zealand, South Africa, Caribbean fought; China and Egypt supplied labourers (Chinese Labour Corps behind the lines) · stereotype of "the Hun", hostility to German residents, welcome to Belgian refugees.</div>
+<div class="tw"><table><tr><th>Term</th><th>Meaning</th></tr><tr><td>Western Front</td><td>Line of trenches in France and Belgium</td></tr><tr><td>Pals battalion</td><td>Unit of volunteers from the same community</td></tr><tr><td>DORA</td><td>Defence of the Realm Act, a wartime law</td></tr><tr><td>Conscription</td><td>Compulsory military service</td></tr><tr><td>Conscientious objector</td><td>Refuses to fight for moral or religious reasons</td></tr><tr><td>Propaganda</td><td>Information used to influence opinion</td></tr><tr><td>Home front</td><td>Civilian life during war</td></tr></table></div>
+<details><summary>Questions from the lesson (tap for answers)</summary><ol><li><b>Pals battalion:</b> a unit of friends, neighbours and workmates who volunteered together.</li><li><b>Groups for the Empire:</b> soldiers from India, Canada, Australia, NZ, South Africa, Caribbean; labourers from China and Egypt.</li><li><b>Life at home:</b> DORA controlled daily life, women replaced men in factories, propaganda painted the enemy as barbarian.</li><li><b>Anti-German feeling:</b> the royal family changed its German name to Windsor.</li></ol></details>
+<div class="ar fc"><b>🎯 باختصار</b><ul><li>سبب دخول بريطانيا: غزو ألمانيا لبلجيكا.</li><li>كتائب "Pals": أصدقاء وجيران وزملاء عمل تطوعوا معاً. DORA: قانون يمنح الدولة سلطة على الحياة اليومية.</li><li>فيلق العمال الصيني عمل خلف خطوط الجبهة الغربية. المستنكف ضميرياً يرفض القتال لأسباب أخلاقية أو دينية.</li></ul></div>
+
+<h2 id="s3">🔴 3. WWI: Endings, Memory and a Changed World <span class="tag">⭐ Q11–15</span></h2>
+<h3>Key events</h3>
+<ul><li><b>Armistice</b> ends fighting; <b>Treaty of Versailles</b> sets peace terms.</li><li><b>Representation of the People Act</b>: vote to <b>all men (21+)</b> and <b>many women over 30</b>.</li><li>"Homes fit for heroes" meet unemployment and unrest; influenza pandemic.</li><li><b>Cenotaph</b> and <b>Unknown Warrior</b> = national remembrance; <b>poppy</b> = symbol of Remembrance Day.</li><li><b>War poets</b> (<b>Wilfred Owen, Siegfried Sassoon</b>) challenge the myth of glorious war.</li><li>Irish War of Independence → <b>partition</b>, Irish Free State.</li><li>Mandates in the Middle East; Balfour Declaration; Sykes–Picot.</li><li>Race riots in port cities as demobilised men compete for jobs.</li></ul>
+<div class="def"><b>Cultural focus:</b> <b>memory culture</b> (loss turned into ritual: silence, poppy, memorials) · myth vs reality: "lost generation", "lions led by donkeys" · gender and citizenship: vote extended but <b>unequally</b> · colonial soldiers asked for self-rule; Middle East tension; racism in port cities.</div>
+<div class="tw"><table><tr><th>Term</th><th>Meaning</th></tr><tr><td>Armistice</td><td>Agreement to stop fighting</td></tr><tr><td>Treaty</td><td>Formal written agreement between states</td></tr><tr><td>Mandate</td><td>Territory governed by one state for the League of Nations</td></tr><tr><td>Partition</td><td>Division of a country</td></tr><tr><td>Remembrance</td><td>Honouring the dead</td></tr><tr><td>Demobilisation</td><td>Return of soldiers to civilian life</td></tr><tr><td>Lost generation</td><td>A whole generation of young men destroyed by war</td></tr><tr><td>War poet</td><td>Soldier-writer who described the realities of war</td></tr></table></div>
+<details><summary>Questions from the lesson (tap for answers)</summary><ol><li><b>How Britain remembered:</b> memorials, annual gathering at the Cenotaph, the poppy.</li><li><b>War poets:</b> they described the horror of the trenches and changed how people thought about heroism.</li><li><b>Unequal vote:</b> men from 21, but only many women, from 30.</li><li><b>Colonial soldiers asked:</b> why were they not free themselves?</li></ol></details>
+<div class="ar fc"><b>🎯 باختصار</b><ul><li>الهدنة (armistice) = اتفاق لوقف القتال، وليست معاهدة سلام.</li><li>قانون التمثيل: كل الرجال فوق 21 + كثير من النساء فوق 30 (تصويت غير متساوٍ).</li><li>النصب (Cenotaph) والجندي المجهول والخشخاش = تذكّر قتلى الحرب. الشاعران أوين وساسون = شعراء الحرب.</li></ul></div>
+
+<h2 id="s4">🔴 4. The Inter-war Years (1): Economy, Class and Popular Culture <span class="tag">⭐ Q16–20</span></h2>
+<h3>Key events</h3>
+<ul><li>Post-war boom → <b>slump</b>, mass unemployment, decline of old industries.</li><li><b>Coal crisis → General Strike</b>. First Labour government.</li><li><b>Wall Street Crash → Great Depression</b>; the <b>dole</b>, hunger marches; <b>Jarrow March</b> = protest against <b>unemployment</b>.</li><li>National Government; deepening <b>regional divide</b>; new industries and suburbs in south and Midlands.</li><li><b>BBC</b>, cinema, cheap papers → mass culture; American films and jazz; modernism.</li></ul>
+<div class="def"><b>Cultural focus:</b> <b>two Britains</b> (depressed north, South Wales, Scotland vs prosperous south and Midlands) · BBC: <b>inform, educate and entertain</b> · <b>Americanisation</b> (Hollywood, jazz, dance halls) · African American musicians, Indian and Black seafarers, Empire Exhibition.</div>
+<div class="tw"><table><tr><th>Term</th><th>Meaning</th></tr><tr><td>Slump</td><td>Sharp fall in economic activity</td></tr><tr><td>Dole</td><td>Unemployment benefit</td></tr><tr><td>General Strike</td><td>Nationwide strike supporting the miners</td></tr><tr><td>Regional divide</td><td>Economic gap between regions</td></tr><tr><td>Mass media</td><td>Radio, cinema, press</td></tr><tr><td>Suburbia</td><td>Residential areas on city edges</td></tr><tr><td>Americanisation</td><td>Spread of American culture</td></tr><tr><td>Modernism</td><td>Movement that broke with tradition</td></tr></table></div>
+<details><summary>Questions from the lesson (tap for answers)</summary><ol><li><b>"Two Britains":</b> declining industrial north/Wales/Scotland on the dole vs a prosperous south and Midlands with new industries and suburbs.</li><li><b>BBC:</b> promised to inform, educate and entertain; its calm voices created a shared national culture.</li><li><b>American influences:</b> films (Hollywood) and jazz (new fashions, ideas of youth and freedom).</li><li><b>Writers:</b> modernist experiments; others such as <b>George Orwell</b> described poverty in the industrial north.</li></ol></details>
+<div class="ar fc"><b>🎯 باختصار</b><ul><li>الإضراب العام مرتبط بأزمة الفحم. مسيرة جارو = احتجاج على البطالة.</li><li>"بريطانيتان": شمال فقير (فحم، سفن، قطن) وجنوب غني (سيارات وكهرباء وضواحٍ).</li><li>هيئة الإذاعة BBC: تُعلم، تُثقف، تُسلي. التأثير الأمريكي: أفلام هوليوود والجاز.</li></ul></div>
+
+<h2 id="s5">🟠 5. The Inter-war Years (2): Empire, Extremism and the Road to War <span class="tag no">not tested last year</span></h2>
+<h3>Key events</h3>
+<ul><li><b>Gandhi</b>'s civil disobedience → talks, Government of India Act.</li><li><b>Statute of Westminster</b>: Dominions equal, self-governing partners in the Commonwealth.</li><li><b>Mosley</b>'s British Union of Fascists marches in the East End; <b>Battle of Cable Street</b>: Jewish, Irish and working-class communities block it.</li><li><b>Abdication Crisis</b>: Edward VIII gives up the throne to marry Wallis Simpson (divorced American).</li><li>League of Nations fails; rearmament; Spanish Civil War (International Brigades).</li><li><b>Appeasement</b> and <b>Munich Agreement</b>; <b>Kindertransport</b> saves thousands of mostly Jewish children; Germany invades Poland → war.</li></ul>
+<div class="def"><b>Cultural focus:</b> Commonwealth as a "family of nations" · fascism vs anti-fascism · monarchy, morality and public opinion · responses to refugees: sympathy, anti-Semitism, indifference.</div>
+<details><summary>Terms and lesson questions (tap)</summary><p><b>Terms:</b> civil disobedience = peaceful refusal to obey laws as protest · Dominion = self-governing country of the Empire · Commonwealth = association of former British territories · fascism = far-right authoritarian ideology · abdication = giving up the throne · appeasement = concessions to avoid conflict · rearmament = building up forces · refugee = person forced to flee.</p><ol><li><b>Dominions:</b> became fully self-governing partners in the Commonwealth.</li><li><b>Cable Street:</b> local Jews, Irish dockers and workers.</li><li><b>King gave up throne:</b> to marry a divorced American.</li><li><b>Kindertransport:</b> rescued thousands of mostly Jewish children; Britons opened their homes.</li></ol></details>
+
+<h2 id="s6">🟠 6. Britain during the Second World War <span class="tag no">not tested last year</span></h2>
+<h3>Key events</h3>
+<ul><li>Phoney War; <b>evacuation</b> of children. Fall of France; <b>Dunkirk</b> (naval and civilian boats).</li><li><b>Churchill</b> leads a coalition. <b>Battle of Britain</b> (RAF vs Luftwaffe). <b>The Blitz</b> (London, Coventry; shelters, "Blitz spirit").</li><li>Rationing, "Dig for Victory", Home Guard, women in factories and services; <b>Ministry of Information</b> propaganda.</li><li>USSR and USA enter; American troops arrive. <b>Beveridge Report</b>; D-Day; VE Day.</li></ul>
+<div class="def"><b>Cultural focus:</b> <b>"People's War"</b> (story of unity, questioned by historians as a <b>myth</b>) · class mixing: middle-class hosts discover urban poverty · Empire: Indian, African, Caribbean volunteers · Allies and "aliens": Polish, Czech, French forces; American GIs and the <b>colour bar</b>; <b>internment</b> of "enemy aliens".</div>
+<details><summary>Terms and lesson questions (tap)</summary><p><b>Terms:</b> Blitz = German bombing of British cities · evacuation = moving people (children) from danger · rationing = limiting food/goods per person · coalition = government of several parties · Home Guard = volunteer defence force · internment = imprisonment without trial · Beveridge Report = plan for a welfare state.</p><ol><li><b>Blitz spirit:</b> story of courage and unity, helped by Churchill's speeches.</li><li><b>Evacuation discovery:</b> middle-class hosts met poor urban children, discovering poverty.</li><li><b>Foreign forces:</b> India, Africa, Caribbean, Poland, Czechoslovakia, France, USA.</li><li><b>"Myth":</b> the unified "People's War" story hides divisions such as the colour bar and internment.</li></ol></details>
+
+<h2 id="s7">🟠 7. Post-war Britain: Welfare State, Austerity, End of Empire <span class="tag no">not tested last year</span></h2>
+<h3>Key events</h3>
+<ul><li><b>Labour landslide</b> over Churchill. Beveridge → <b>National Insurance and the NHS</b>. <b>Nationalisation</b> of coal, railways, Bank of England.</li><li>Austerity, rationing, American aid; Cold War, NATO, British nuclear weapons.</li><li>Independence of <b>India and Pakistan</b> (partition); withdrawal from Palestine. <b>Festival of Britain</b>.</li><li><b>Suez Crisis</b> exposes limits of British power. "<b>Wind of Change</b>", decolonisation in Africa; Empire → Commonwealth.</li></ul>
+<div class="def"><b>Cultural focus:</b> consensus politics · identity after empire: the "special relationship" with the USA · austerity culture · migration towards Britain after decolonisation.</div>
+<details><summary>Terms and lesson questions (tap)</summary><p><b>Terms:</b> welfare state = state protects basic needs · austerity = hardship and strict spending control · nationalisation = state ownership of industry · consensus = general agreement between parties · decolonisation = end of colonial rule · Cold War = USA vs USSR tension · Suez Crisis = failed British-French-Israeli intervention in Egypt.</p><ol><li><b>Five giants:</b> Want, Disease, Ignorance, Squalor, Idleness.</li><li><b>Labour created/expanded:</b> the NHS, social insurance, nationalised key industries.</li><li><b>Suez showed:</b> Britain could no longer act without American approval.</li><li><b>Empire changed:</b> shrank (India, Pakistan independent), became a Commonwealth of equal members.</li></ol></details>
+
+<h2 id="s8">🟠 8. Immigration, Race and Multicultural Britain <span class="tag no">not tested last year</span></h2>
+<h3>Key events</h3>
+<ul><li><b>Empire Windrush</b>: first large Caribbean migration. <b>British Nationality Act</b>: Commonwealth subjects = Citizens of the UK and Colonies.</li><li>Recruitment for NHS, transport, factories (Caribbean, India, Pakistan, East Africa).</li><li>Discrimination, <b>colour bar</b>, <b>Notting Hill riots</b> → Notting Hill Carnival.</li><li>Commonwealth Immigrants Acts (restrict) vs Race Relations Acts (ban discrimination). <b>Enoch Powell</b>'s "Rivers of Blood" speech.</li><li>1960s youth culture (Beatles, reggae, ska; later bhangra). Brixton riots; Windrush scandal.</li></ul>
+<div class="def"><b>Cultural focus:</b> "the empire comes home" · three models: <b>assimilation</b> (absorb minorities), <b>integration</b> (participate while keeping identity), <b>multiculturalism</b> (respect many cultures) · <b>Hall</b>: identity is never pure, always "becoming" · <b>Gilroy</b>: debate on who counts as "British" · <b>Byram</b>: intercultural competence = knowledge, attitudes, skills, critical cultural awareness.</div>
+<details><summary>Terms and lesson questions (tap)</summary><p><b>Terms:</b> immigration = coming to live in a new country · citizenship = legal membership of a state · colour bar = discrimination by skin colour · diaspora = community dispersed from its homeland · hybridity = mixing of cultural forms and identities.</p><ol><li><b>Why migrant workers:</b> Britain needed workers for hospitals, buses and factories after the war.</li><li><b>Problems:</b> discrimination in housing and employment; violence (Notting Hill riots).</li><li><b>Government response:</b> laws limiting immigration + Race Relations Acts outlawing discrimination.</li><li><b>Hall's "becoming":</b> identity is never pure or fixed; it keeps changing.</li></ol></details>
+<div class="ar fc"><b>🎯 باختصار</b><ul><li>الاستيعاب = ذوبان الأقلية في ثقافة الأغلبية؛ الاندماج = المشاركة مع الحفاظ على الهوية؛ التعددية الثقافية = احترام الثقافات المتعددة.</li><li>ستيوارت هول: الهوية عملية "صيرورة" لا تنتهي. بول جيلروي: من يُعتبر "بريطانياً"؟</li></ul></div>
+
+<h2 id="tl">🔴 Timeline cheat sheet</h2>
+<div class="tw"><table><tr><th>Period</th><th>Remember</th></tr>
+<tr><td>Edwardian (1901–1910)</td><td>Edward VII · pensions · Parliament Act · suffragettes · Aliens Act</td></tr>
+<tr><td>WWI (1914–1918)</td><td>Belgium · Pals · DORA · conscription · Windsor · Easter Rising</td></tr>
+<tr><td>1918–1920s</td><td>Armistice · Versailles · vote for men 21+/women 30+ · Cenotaph · poppy · Irish partition</td></tr>
+<tr><td>Inter-war</td><td>General Strike · Wall Street Crash · Jarrow · BBC · Cable Street · Abdication · Munich · Kindertransport</td></tr>
+<tr><td>WWII</td><td>Dunkirk · Battle of Britain · Blitz · rationing · People's War myth · Beveridge · D-Day</td></tr>
+<tr><td>After 1945</td><td>NHS · nationalisation · India/Pakistan · Suez · Windrush · Notting Hill · Race Relations Acts</td></tr></table></div>
+
+<h2 id="r">🟢 Reading list</h2>
+<ul><li>Byram (1997) <i>Teaching and Assessing Intercultural Communicative Competence</i></li><li>Calder (1969) <i>The People's War</i> · Clarke (1996) <i>Hope and Glory</i> · Fussell (1975) <i>The Great War and Modern Memory</i></li><li>Gilroy (1987) <i>There Ain't No Black in the Union Jack</i> · Hall (1990) <i>Cultural Identity and Diaspora</i></li><li>Marwick <i>The Deluge</i> · Phillips &amp; Phillips (1998) <i>Windrush</i> · Schama <i>A History of Britain</i> · Taylor <i>English History 1914–1945</i></li></ul>
+<p class="sub">Good luck! 🍀 Based on the course “Civilisation, Culture and Interculturality 1” (Benmarouf) and last year's test.</p>
+</main>
+<button id="up" aria-label="Back to top" onclick="scrollTo({top:0,behavior:'smooth'})">⬆</button>
+<script>
+(function(){
+var main=document.querySelector("main");
+[].slice.call(main.querySelectorAll(":scope > h2")).forEach(function(h){
+ var d=document.createElement("details");d.className="sec";d.id=h.id;h.removeAttribute("id");
+ var s=document.createElement("summary");h.parentNode.insertBefore(d,h);s.appendChild(h);d.appendChild(s);
+ var n=d.nextSibling;while(n&&!(n.nodeType===1&&n.tagName==="H2")){var nx=n.nextSibling;d.appendChild(n);n=nx}
+ if(d.id==="focus")d.open=true;
+});
+function go(id){var e=document.getElementById(id);if(e){if(e.tagName==="DETAILS")e.open=true;setTimeout(function(){e.scrollIntoView({behavior:"smooth",block:"start"})},40)}}
+[].forEach.call(document.querySelectorAll("nav a"),function(a){a.addEventListener("click",function(ev){ev.preventDefault();var id=a.getAttribute("href").slice(1);go(id);history.replaceState(null,"","#"+id)})});
+function all(v){[].forEach.call(document.querySelectorAll("details.sec"),function(d){d.open=v})}
+document.getElementById("oa").onclick=function(){all(true)};document.getElementById("ca").onclick=function(){all(false)};
+addEventListener("beforeprint",function(){all(true)});
+if(location.hash)go(location.hash.slice(1));
+var b=document.getElementById("bar"),p=document.getElementById("pct");
+function f(){var h=document.documentElement.scrollHeight-innerHeight,v=h>0?Math.min(100,Math.round(scrollY/h*100)):0;b.style.width=v+"%";p.textContent=v+"%"}
+addEventListener("scroll",f,{passive:true});f();
+})();
+</script>
+
+</body>
+</html>
