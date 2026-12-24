@@ -53,7 +53,25 @@ summary{cursor:pointer;font-weight:700;font-family:system-ui,sans-serif}
 .ctl{display:flex;gap:8px;margin:6px 0 14px;font:14px system-ui,sans-serif}
 .ctl button{padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ac);cursor:pointer}
 .leg{font:14px/1.7 system-ui,sans-serif}
-</style>
+</style><style id="theme">
+:root{--bg:#f4f3ff;--card:#fff;--line:#dcd9f5;--ac:#5b3fd6}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171535;--fg:#f1efff;--mut:#bdb8e0;--card:#23204a;--line:#3d3873;--ac:#8fd8ff;--arbg:#17344a;--arln:#5ff0b5;--exbg:#3b2d3f;--exln:#ffc857;--fcbg:#2c2763;--fcln:#c3a6ff}}
+body::after{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none;background:radial-gradient(circle at 20% 20%,rgba(150,90,255,.28),transparent 35%),radial-gradient(circle at 80% 30%,rgba(0,190,255,.22),transparent 35%),radial-gradient(circle at 50% 85%,rgba(255,80,170,.18),transparent 35%);animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(6%,-5%) rotate(8deg)}}
+h1{background:linear-gradient(90deg,#8b5cf6,#0ea5e9,#ec4899,#8b5cf6);background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 8s linear infinite}
+@keyframes shine{to{background-position:300%}}
+h1,h2{font-family:"Trebuchet MS",system-ui,sans-serif}
+#bar{background:linear-gradient(90deg,#8b5cf6,#0ea5e9,#ec4899)!important;height:4px!important}
+a.card,details,.def,.ex,.ar,.tw table,nav a{border-radius:14px;transition:transform .25s,box-shadow .25s}
+a.card:hover,a.card:focus-visible,details:hover,nav a:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(120,90,255,.35)}
+a.card{--c:#8b5cf6;border-left:6px solid var(--c);background:linear-gradient(110deg,color-mix(in srgb,var(--c) 22%,var(--card)),var(--card) 70%);animation:rise .6s backwards}
+a.card b{color:var(--fg)}
+a.card:nth-of-type(2){--c:#ec4899;animation-delay:.08s}a.card:nth-of-type(3){--c:#f59e0b;animation-delay:.16s}a.card:nth-of-type(4){--c:#10b981;animation-delay:.24s}a.card:nth-of-type(5){--c:#0ea5e9;animation-delay:.32s}a.card:nth-of-type(6){--c:#f43f5e;animation-delay:.4s}a.card:nth-of-type(7){--c:#a3e635;animation-delay:.48s}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}}
+details[open]>*:not(summary){animation:rise .35s}
+@media (prefers-reduced-motion:reduce){*,body::after{animation:none!important;transition:none!important}}
+@media print{body::after{display:none}h1{color:#000;background:none}}
+</style><style>.ctl button{background:var(--card);color:var(--ac);border:1px solid var(--line);border-radius:14px;transition:transform .25s,box-shadow .25s}.ctl button:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(120,90,255,.35)}</style>
 </head>
 <body>
 <header><span>📖 Literature L3/S1 – Revision</span><span id="pct">0%</span><i id="bar"></i></header>
