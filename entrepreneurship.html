@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Entrepreneurship – Revision</title><style>
+:root{--bg:#fbfaf7;--fg:#1d2330;--mut:#5b6475;--card:#fff;--line:#e3e0d8;--ac:#1f5fbf;--arbg:#eef6ee;--arln:#2e8b57;--exbg:#fff6e0;--exln:#d99a00;--fcbg:#eaf1fc;--fcln:#1f5fbf;--hot:#c0392b;--nope:#7a7f8c}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#14171d;--fg:#e8eaf0;--mut:#a3abbb;--card:#1c212b;--line:#2d3442;--ac:#7fb0ff;--arbg:#17261d;--arln:#4cc487;--exbg:#2a2412;--exln:#e0b13a;--fcbg:#162235;--fcln:#7fb0ff;--hot:#ff8a7a;--nope:#98a0b0}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#14171d;--fg:#e8eaf0;--mut:#a3abbb;--card:#1c212b;--line:#2d3442;--ac:#7fb0ff;--arbg:#17261d;--arln:#4cc487;--exbg:#2a2412;--exln:#e0b13a;--fcbg:#162235;--fcln:#7fb0ff;--hot:#ff8a7a;--nope:#98a0b0}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.65 Georgia,"Times New Roman",serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--card);border-bottom:1px solid var(--line);padding:8px 16px;font:600 15px system-ui,sans-serif;display:flex;justify-content:space-between;gap:8px}
+#bar{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:var(--ac)}
+main{max-width:760px;margin:0 auto;padding:20px 16px 80px}
+h1{font-size:1.9em;line-height:1.2;margin:.4em 0 .2em}
+h2{font-size:1.45em;margin:2.2em 0 .4em;padding-top:.6em;border-top:2px solid var(--line);color:var(--ac)}
+h3{font-size:1.1em;margin:1.4em 0 .3em}
+p,li{margin:.5em 0}
+.sub{color:var(--mut);font-family:system-ui,sans-serif;font-size:.9em}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0;font:14px system-ui,sans-serif}
+nav a{padding:5px 10px;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--ac);text-decoration:none}
+nav a{text-align:center;line-height:1.35}.na{font:13px "Segoe UI",Tahoma,Arial,sans-serif;color:var(--arln)}
+#up{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ac);font-size:20px;cursor:pointer;z-index:12;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.aq{display:block;direction:rtl;text-align:right;font:15px/1.6 "Segoe UI",Tahoma,Arial,sans-serif;color:var(--arln);margin-top:3px}
+.tag{display:inline-block;font:700 12px system-ui,sans-serif;padding:2px 8px;border-radius:99px;vertical-align:middle;margin-left:6px;color:#fff;background:var(--hot)}
+.tag.no{background:var(--nope)}
+.ar{direction:rtl;text-align:right;background:var(--arbg);border-right:5px solid var(--arln);padding:10px 14px;border-radius:8px;margin:12px 0;font:17px/1.9 "Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif}
+.ar>b:first-child{display:block;color:var(--arln);margin-bottom:4px}
+.ar .it{padding:5px 0;border-bottom:1px dashed var(--line)}.ar .it:last-child{border-bottom:0}
+.ar .it b{color:var(--fg)}.ar .en{font:600 14px system-ui,sans-serif;color:var(--arln);unicode-bidi:isolate}
+.fc{background:var(--fcbg);border-right-color:var(--fcln)}.fc>b:first-child{color:var(--fcln)}.fc li{margin:3px 0}
+.ar ul{padding-right:20px;padding-left:0;margin:4px 0}
+.ex{background:var(--exbg);border-left:5px solid var(--exln);padding:8px 14px;border-radius:8px;margin:10px 0}
+.def{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--ac);padding:8px 14px;border-radius:8px;margin:10px 0}
+.tw{overflow-x:auto;margin:10px 0}
+table{border-collapse:collapse;width:100%;min-width:480px;font:15px/1.45 system-ui,sans-serif;background:var(--card)}
+th,td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:var(--bg)}
+td[dir=rtl]{text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-size:16px}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 14px;margin:10px 0}
+summary{cursor:pointer;font-weight:700;font-family:system-ui,sans-serif}
+@media print{header,#up{display:none}}
+</style><style id="theme">
+:root{--bg:#f4f3ff;--card:#fff;--line:#dcd9f5;--ac:#5b3fd6}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171535;--fg:#f1efff;--mut:#bdb8e0;--card:#23204a;--line:#3d3873;--ac:#8fd8ff;--arbg:#17344a;--arln:#5ff0b5;--exbg:#3b2d3f;--exln:#ffc857;--fcbg:#2c2763;--fcln:#c3a6ff}}
+body::after{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none;background:radial-gradient(circle at 20% 20%,rgba(150,90,255,.28),transparent 35%),radial-gradient(circle at 80% 30%,rgba(0,190,255,.22),transparent 35%),radial-gradient(circle at 50% 85%,rgba(255,80,170,.18),transparent 35%);animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(6%,-5%) rotate(8deg)}}
+h1{background:linear-gradient(90deg,#8b5cf6,#0ea5e9,#ec4899,#8b5cf6);background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 8s linear infinite}
+@keyframes shine{to{background-position:300%}}
+h1,h2{font-family:"Trebuchet MS",system-ui,sans-serif}
+#bar{background:linear-gradient(90deg,#8b5cf6,#0ea5e9,#ec4899)!important;height:4px!important}
+a.card,details,.def,.ex,.ar,.tw table,nav a{border-radius:14px;transition:transform .25s,box-shadow .25s}
+a.card:hover,a.card:focus-visible,details:hover,nav a:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(120,90,255,.35)}
+a.card{--c:#8b5cf6;border-left:6px solid var(--c);background:linear-gradient(110deg,color-mix(in srgb,var(--c) 22%,var(--card)),var(--card) 70%);animation:rise .6s backwards}
+a.card b{color:var(--fg)}
+a.card:nth-of-type(2){--c:#ec4899;animation-delay:.08s}a.card:nth-of-type(3){--c:#f59e0b;animation-delay:.16s}a.card:nth-of-type(4){--c:#10b981;animation-delay:.24s}a.card:nth-of-type(5){--c:#0ea5e9;animation-delay:.32s}a.card:nth-of-type(6){--c:#f43f5e;animation-delay:.4s}a.card:nth-of-type(7){--c:#a3e635;animation-delay:.48s}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}}
+details[open]>*:not(summary){animation:rise .35s}
+@media (prefers-reduced-motion:reduce){*,body::after{animation:none!important;transition:none!important}}
+@media print{body::after{display:none}h1{color:#000;background:none}}
+</style></head><body><header><span>📘 Entrepreneurship</span><span id="pct">0%</span><i id="bar"></i></header><main><h1>Entrepreneurship</h1><p class="sub">The simple version.</p><nav><a href="#s0">What is this module?</a><a href="#s1">What do I do?</a><a href="#s2">Words to know</a><a href="#s3">The 4 main ideas</a><a href="#s4">What helps founders succeed</a><a href="#s5">Who can help you in Algeria</a><a href="#s6">Test yourself</a><a href="#s7">Two topics with no lesson yet</a></nav><h2 id="s0">1. What is this module?</h2><div class="def">It is about <b>how to start your own business</b>: find an idea, turn it into a project, and know who can help you.</div><div class="ar" lang="ar" dir="rtl">💡 المادة باختصار: كيف تبدأ مشروعك الخاص.</div><h2 id="s1">2. What do I do?</h2><p>Your mark is 100% continuous assessment, and the syllabus also lists a final test. Ask your teacher what counts. To get ready:</p><ul><li>Learn the small word list (part 3).</li><li>Understand the 4 ideas (part 4).</li><li>Answer the questions in part 7 without looking.</li></ul><h2 id="s2">3. Words to know</h2><ul><li><b>Capital:</b> money you start with.</li><li><b>Revenue:</b> money that comes in.</li><li><b>Net profit:</b> money left after paying all costs.</li><li><b>Investor:</b> the person who puts money in.</li><li><b>Client:</b> the person who buys.</li><li><b>Market:</b> where you sell and compete.</li><li><b>Start-up:</b> a new organisation with a creative idea.</li></ul><h2 id="s3">4. The 4 main ideas</h2><h3>Entrepreneurship</h3><p>Seeing an opportunity, gathering what you need, taking a risk, and making a profit.</p><h3>Entrepreneur</h3><p>The person who does it. He or she takes initiative, does not give up, and takes calculated risks.</p><h3>Creativity and innovation</h3><p><b>Creativity</b> = having a new idea. <b>Innovation</b> = making that idea real and useful.</p><h3>Entrepreneurship is not the same as an SME</h3><p>Entrepreneurship is the <b>process</b> of creating a business. An SME (small or medium enterprise) is the <b>business</b> itself.</p><div class="ar" lang="ar" dir="rtl">💡 الإبداع فكرة، والابتكار تطبيقها. ريادة الأعمال عملية، والمؤسسة هي الشركة.</div><h2 id="s4">5. What helps founders succeed</h2><p>A study asked 549 successful US founders. The top answers:</p><ul><li>Work experience (96%).</li><li>Learning from past successes (88%).</li><li>A good management team (82%).</li></ul><p>Most used their <b>own savings</b> to start their first business (70%).</p><h2 id="s5">6. Who can help you in Algeria</h2><ul><li><b>Money:</b> Local Development Bank, start-up financing fund.</li><li><b>Support for young or unemployed people:</b> youth employment agency, unemployment insurance fund.</li><li><b>Guidance:</b> business incubators.</li><li><b>Also on the list:</b> investment development agency, self-employed contractors agency.</li></ul><h2 id="s6">7. Test yourself</h2><details><summary>What is entrepreneurship?</summary><p>The process of seeing an opportunity and creating a business, with risk and reward.</p></details><details><summary>Creativity or innovation: what is the difference?</summary><p>Creativity is the new idea. Innovation puts it into practice.</p></details><details><summary>Is an SME the same as entrepreneurship?</summary><p>No. One is a firm, the other is a process.</p></details><details><summary>Name three qualities of an entrepreneur.</summary><p>Initiative, perseverance, taking calculated risks.</p></details><details><summary>What is net profit?</summary><p>What is left after all expenses.</p></details><details><summary>Name two institutions that help.</summary><p>Business incubators and the Local Development Bank.</p></details><h2 id="s7">8. Two topics with no lesson yet</h2><p>Your syllabus has these, but your files do not teach them. This is general knowledge:</p><ul><li><b>Project management:</b> start, plan, do, check, finish.</li><li><b>Business Model Canvas:</b> one page showing your customers, your offer, how you reach them, your costs and your income.</li></ul><p class="sub">Good luck! 🍀</p></main><button id="up" aria-label="Back to top" onclick="scrollTo({top:0,behavior:'smooth'})">⬆</button><script>
+(function(){var b=document.getElementById("bar"),p=document.getElementById("pct");
+function f(){var h=document.documentElement.scrollHeight-innerHeight,v=h>0?Math.min(100,Math.round(scrollY/h*100)):0;b.style.width=v+"%";p.textContent=v+"%"}
+addEventListener("scroll",f,{passive:true});f()})();
+</script></body></html>
